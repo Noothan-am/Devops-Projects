@@ -6,9 +6,9 @@ on:
     branches:
       - main
     paths-ignore:
-      - 'helm/*'
-      - 'k8s/*'
-      - 'README.md'
+      - '**/helm/**'
+      - '**/k8s/**'
+      - '**/README.md'
     
 jobs:
   build:
@@ -46,5 +46,5 @@ jobs:
         git config --global user.email "noothanam13@gmail.com"
         git config --global user.name "Noothan-Am"
         git add go-web-app/go-web-app/k8s/helm/random-helm-chart/values.yaml
-        git commit -m "Update tag in Helm chart"
+        git commit -m "Update tag in Helm chart [skip ci]"
         git push
